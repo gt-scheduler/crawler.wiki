@@ -18,7 +18,7 @@ To get logs from GitHub Actions runs in the form where you can query them, follo
 2. Save the file that opens up to your computer, and copy the path it is at
 3. In a terminal, run the following command, replacing `downloaded_log.txt` with the path of the downloaded file (**note**: this command will probably only work on Unix-like systems (Linux and probably macOS), so your mileage may vary. If you're running into issues, try running it on a Linux computer):
 
-    ```
+    ```sh
     cat downloaded_log.txt | grep '"ts":"' | sed -re 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}.[0-9]+Z //' | jq -cs '.'
     ```
     In this command just as the previous one, simply replace the *identity query* (the `.` in the above snippet) with the contents of snippets from later on in this page (and make sure to include single quotes around it).
