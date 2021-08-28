@@ -36,5 +36,5 @@ map(select(.level == "warn" or .level == "error"))
 The following query can be used to get all locations that the crawler was unable to match to one of its [known locations](https://github.com/gt-scheduler/crawler/blob/master/src/steps/parse.ts):
 
 ```py
-map(select(.message == "encountered unknown class locations")) | [.[].missingLocations] | flatten
+map(select(.message == "encountered unknown class locations")) | [.[].missingLocations] | flatten | unique
 ```
