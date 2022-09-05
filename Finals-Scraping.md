@@ -28,7 +28,7 @@ Convert the PDF schedule to a DataFrame
 
 `parseFile` takes a term number as input and looks it up in `matrix.json` to find the PDF address.
 
-<br>The key is one of the terms identified by the scraper [here](https://gt-scheduler.github.io/crawler/202008.json).
+<br>The key is one of the terms identified by the scraper [here](https://gt-scheduler.github.io/crawler/index.json).
 <br>The value is the direct address for the PDF file such as [this](https://registrar.gatech.edu/files/202208%20Final%20Exam%20Matrix.pdf)
 
 Once the file is fetched, it's parsed with Tabula, creating different blocks
